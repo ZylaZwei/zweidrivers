@@ -1,8 +1,8 @@
 
 
 /////////// 2019 MACBOOK PRO 16' AMD RADEON PRO 5300M ONLY //////////// 
-1. [AMD 26.6.1](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-6-1.html) (25.2.1 kernel)
-2. [AMD 25.2.1](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-25-2-1.html) (original kernel)
+1. [AMD 26.6.1](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-26-6-1.html) 
+2. [AMD 25.2.1](https://www.amd.com/en/resources/support-articles/release-notes/RN-RAD-WIN-25-2-1.html)
 
 1. Download or clone this repository 
 2. Download the official AMD driver matching your GPU
