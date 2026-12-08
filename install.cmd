@@ -12,7 +12,7 @@ if %errorlevel% neq 0 (
 :Menu
 cls
 echo.
-echo  Project Falcon - AMD Driver Installer
+echo  AMD Driver Installer
 echo  ____________________________________
 echo.
 echo  Select driver to install:
